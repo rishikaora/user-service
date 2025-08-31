@@ -1,0 +1,13 @@
+package com.example.user.dto;
+
+public class UserDto {
+    private String username;
+    private String email;
+
+    public UserDto(String username, String email) {
+        this.username = username;
+        this.email = email;
+    }
+
+    // Getters and Setters
+}
